@@ -1,0 +1,5 @@
+In order to use the existing "rules", you need to create Playlist and Experiment objects through the admin interface.
+The admin interface is accessible at `localhost:8000/admin`. Before logging in, create a superuser by logging into the container of the backend. To find out the name, run `docker ps`, it should list all running container names. The container of the backend is most likely called `aml-experiments_server_1` (check 'NAMES' column). To connect to it, run:
+`docker exec -it aml-experiments_server_1 bash`
+This lets you execute shell commands on the container.
+Then run `./manage.py createsuperuser`, and proceed to enter username, password and email address as prompted. After that, you can log into the admin interface to create a playlist and experiment. Make sure to adjust `REACT_APP_EXPERIMENT_SLUG` in your .env file accordingly.
